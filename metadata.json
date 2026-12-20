@@ -1,0 +1,6 @@
+{
+  "name": "DayFlow",
+  "description": "Daily task, schedule, activity note, completion report, and multi-recipient reminder manager with WhatsApp, Telegram, and local notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
